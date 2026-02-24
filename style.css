@@ -1,0 +1,44 @@
+div {
+  background-color: blue;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  position: relative;
+  top: 100px;
+  left: 500px;
+  animation-name: circulo;
+  animation-duration: 6s;
+  animation-iteration-count: infinite;
+}
+
+.circulo-2 {
+  background-color: blue;
+  width: 100px;
+  height: 100px;
+  border-radius: 20%;
+  position: relative;
+  top: 100px;
+  left: 500px;
+  animation-name: circulo;
+  animation-duration: 6s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes circulo {
+  0% {
+    background-color: blue;
+    top: 0px;
+  }
+  
+  25% {
+    left:5px
+  }
+  
+  50% {
+    
+  }
+  100% { 
+    background-color: pink;
+  }
+  
+}
